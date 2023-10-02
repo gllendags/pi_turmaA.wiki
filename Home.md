@@ -1,4 +1,4 @@
-Projeto Escola Cidade .INFO
+# Projeto Escola Cidade .INFO
 
 | nome | responsabilidade | e-mail |
 | :---         |     :---:      |          ---: |
