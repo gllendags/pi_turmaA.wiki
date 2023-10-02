@@ -1,4 +1,4 @@
-Projeto Escola X
+Projeto Escola Cidade .INFO
 
 | nome | responsabilidade | e-mail |
 | :---         |     :---:      |          ---: |
