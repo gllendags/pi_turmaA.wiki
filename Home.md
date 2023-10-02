@@ -5,6 +5,6 @@
 | glenda   |  wiki do projeto e desenvolvimento da tela home  |     | @gllendags
 | lorrany     | wiki do projeto e desenvolvimento da tela home       |  @Marialorrany13     |
 | jaqueline     | prototipagem das telas       |      |              |                      |
-| kauan     | prototipagem das telas       |caang.2022119isinf25@aluno.ifpi.edu.br     |      |  @kauanfer12          |
+| kauan     | prototipagem das telas       |caang.2022119isinf25@aluno.ifpi.edu.br          |  @kauanfer12          |
 | mateus     |       |     |
 | walisson     |       |       |
