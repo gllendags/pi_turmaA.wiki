@@ -1,1 +1,1 @@
-Equpe
+Equipe
