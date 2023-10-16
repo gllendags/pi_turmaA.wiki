@@ -6,3 +6,4 @@ Este projeto tem como finalidade apresentar a cidade de Àgua Branca Piauí, apr
 ## 1.3 Visão Geral 
 Este documento descreve os detalhes sobre as características da cidade.
 ## 2. Posição 
+## 2.1 Oportunidade de Negócios
