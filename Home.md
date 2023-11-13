@@ -1,4 +1,7 @@
 # Projeto Escola Cidade .INFO
+O Projeto é sobre a criação de um site voltado para as informações(Onde comer, onde ficar, o que fazer...) da cidade de Água Branca do Piauí, da disciplina Projeto Integrador.
+
+Equipe
 
 | Nome | Responsabilidades | E-mail |Github|
 | ---         |     ---      |          --- |--- |
