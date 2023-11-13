@@ -12,6 +12,6 @@ O software, a ser implementado, deve apresentar pontos da cidade, por exemplo: a
 
 
 ## 1.3 Visão Geral 
-O sistema irá oferecer uma maneira informatizada e eficiente dos dados coletados sobre a cidade de Água Branca  do Piauí. O usuário terá acesso a fotos e vídeos sobre os pontos da cidade, informações de onde comer, onde ficar, sobre a educação e os lugares de lazer.
+O sistema irá oferecer uma maneira informatizada e eficiente dos dados coletados sobre a cidade de Água Branca do Piauí. O usuário terá acesso a fotos e vídeos sobre os pontos da cidade, informações de onde comer, onde ficar, sobre a educação e os lugares de lazer.
 ## 2. Posição 
 ## 2.1 Oportunidade de Negócios
